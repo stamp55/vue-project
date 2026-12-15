@@ -10,7 +10,7 @@ function calculate(){
 </script>
 
 <template>
-  <h1>โปรแกรมคำนวณ BMI</h1>
+  <h1>โปรแกรมคำนวณ BMI V1.22</h1>
   กรอกน้ำหนักด้วนนะ:
   <input type="text" v-model="weight"> <br>
   กรอกส่วนสูงด้วนนะ:
